@@ -1,0 +1,17 @@
+# Ignore build, install, log folders
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# Colcon test results
+test_results/
+
+# Other temporary files
+*.swp
